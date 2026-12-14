@@ -8,18 +8,6 @@
 
 ###
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=andreinverso.andreinverso&right_color=crimson&left_text=Digital%20Stalkers%20%F0%9F%91%80"  />
-</div>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=andreinverso&locale=en&mode=daily&theme=highcontrast&hide_border=true&border_radius=5" height="150" alt="streak graph"  />
-</div>
-
-###
-
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
   <img width="12" />
@@ -68,6 +56,15 @@
 
 <br clear="both">
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/andreinverso/andreinverso/snake-output/snake.svg" alt="Snake animation" />
+<p align="center">
+  <img src="https://ghchart.rshah.org/andreinverso" alt="Andre's GitHub contribution heatmap" />
+</p>
 
 ###
+
+## Contributing to
+
+- **[stablyai/orca](https://github.com/stablyai/orca)** ![Stars](https://img.shields.io/github/stars/stablyai/orca?style=flat&color=gold): Run a fleet of bots (Claude Code, Codex, Grok, Agy) with your own subscription, on desktop, mobile and remote runtime. Merged a docs fix on how usage tracking reaches the network. Open PRs: host status dots in the host picker, drag-to-reorder for folder workspaces, and a warning when `send` reroutes a coordinator handle to its Run mailbox.
+- **[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** ![Stars](https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?style=flat&color=gold): Open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac and Linux. Three merged PRs on torrents: peers at non-internet addresses are ignored, and a re-added torrent keeps its progress (plus the test that pins it).
+
+<br clear="both">
